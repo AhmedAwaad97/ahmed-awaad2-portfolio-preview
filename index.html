@@ -7,7 +7,7 @@
   <meta name="description" content="Ahmed Mahmoud Awaad, Senior Accountant and ACCA DipIFR holder in Riyadh. Financial reporting, IFRS, VAT and ZATCA, Microsoft Dynamics 365 and Power BI dashboards.">
   <meta name="author" content="Ahmed Mahmoud Awaad">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#08111f">
+  <meta name="theme-color" content="#F7F8FA">
   <link rel="canonical" href="https://ahmedawaad97.github.io/ahmed-awaad2-portfolio/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
@@ -65,7 +65,7 @@
           <li><a href="#skills">Skills</a></li>
           <li><a href="#certifications">Certifications</a></li>
           <li><a href="#contact">Contact</a></li>
-          <li><a class="btn btn-ghost btn-small" href="assets/files/Ahmed_Mahmoud_Awaad_DipIFR_CV_2026.pdf" download>Download CV</a></li>
+          <li><a class="btn btn-primary btn-small" href="assets/files/Ahmed_Mahmoud_Awaad_DipIFR_CV_2026.pdf" download>Download CV</a></li>
         </ul>
       </nav>
     </div>
@@ -73,10 +73,10 @@
 
   <main id="main">
 
-    <!-- Hero: the first screen states the position; the ledger summary carries the facts -->
+    <!-- Hero -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
-        <div>
+        <div class="hero-copy">
           <h1 id="hero-title">Bridging Accounting Expertise with Data-Driven Financial Insights.</h1>
           <p class="positioning">Senior Accountant | ACCA DipIFR | Financial Reporting | Power BI &amp; Data Analytics</p>
           <p class="hero-desc">Senior Accountant and ACCA DipIFR holder with 7+ years in financial operations, reporting and accounting processes. I combine accounting expertise with Power BI, Excel and data analysis to turn financial data into business insights.</p>
@@ -87,29 +87,31 @@
           </div>
         </div>
 
-        <aside class="ledger" aria-label="Summary of position">
-          <dl>
-            <div class="ledger-row"><dt>Position</dt><dd>Senior Accountant, Riyadh</dd></div>
-            <div class="ledger-row"><dt>Qualification</dt><dd>ACCA DipIFR, 2026</dd></div>
-            <div class="ledger-row"><dt>Experience</dt><dd><span class="num" data-count="7" data-suffix="+">7+</span> years across Egypt and Saudi Arabia</dd></div>
-            <div class="ledger-row"><dt>Reporting effort</dt><dd><span class="num" data-count="40" data-suffix="%">40%</span> lower with a Power BI shortage and surplus dashboard</dd></div>
-            <div class="ledger-row"><dt>Systems</dt><dd>Microsoft Dynamics 365 F&amp;O, Dynamics AX, Power BI, Excel</dd></div>
-            <div class="ledger-row"><dt>Tax</dt><dd>VAT and ZATCA compliance</dd></div>
-          </dl>
-        </aside>
+        <div class="hero-visual">
+          <figure class="photo">
+            <img src="assets/images/ahmed-awaad-portrait.jpg" width="800" height="1000" fetchpriority="high" alt="Portrait of Ahmed Mahmoud Awaad in a dark suit and tie, against a grey background">
+          </figure>
+          <aside class="ledger hero-facts" aria-label="Summary of position">
+            <dl>
+              <div class="ledger-row"><dt>Position</dt><dd>Senior Accountant, Riyadh</dd></div>
+              <div class="ledger-row"><dt>Qualification</dt><dd>ACCA DipIFR, 2026</dd></div>
+              <div class="ledger-row"><dt>Experience</dt><dd><span class="num" data-count="7" data-suffix="+">7+</span> years across Egypt and Saudi Arabia</dd></div>
+              <div class="ledger-row"><dt>Reporting effort</dt><dd><span class="num" data-count="40" data-suffix="%">40%</span> lower with a Power BI shortage and surplus dashboard</dd></div>
+              <div class="ledger-row"><dt>Systems</dt><dd>Microsoft Dynamics 365 F&amp;O, Dynamics AX, Power BI, Excel</dd></div>
+              <div class="ledger-row"><dt>Tax</dt><dd>VAT and ZATCA compliance</dd></div>
+            </dl>
+          </aside>
+        </div>
       </div>
     </section>
 
     <!-- About -->
-    <section class="section about" id="about" aria-labelledby="about-title">
+    <section class="section tint" id="about" aria-labelledby="about-title">
       <div class="wrap section-grid">
         <div class="section-head">
           <h2 id="about-title">7+ years in accounting, and a data toolkit to match</h2>
-          <figure class="portrait">
-            <img src="assets/images/ahmed-awaad-portrait.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Ahmed Mahmoud Awaad in a dark suit and tie, against a grey background">
-          </figure>
         </div>
-        <div>
+        <div class="about-body">
           <p>I started as a junior accountant at Tawreda.com in Cairo in 2019. I kept the fixed assets register, watched daily cash balances, and helped with payroll accruals. Within eighteen months I was preparing financial statements and VAT returns, and by 2021 I was supervising the accounting team through month-end close.</p>
           <p>At Integrated Technics in Cairo I took full responsibility for supplier accounts and the general ledger. I supported audits, tax work and financial reports for regulators and shareholders.</p>
           <p>Since March 2025 I have worked in Riyadh for a multi-branch retail network. I lead the commissions section, and I manage the bank section end to end, from daily reconciliations to shortage and surplus adjustments across all branches.</p>
@@ -234,7 +236,7 @@
     </section>
 
     <!-- Projects -->
-    <section class="section" id="projects" aria-labelledby="projects-title">
+    <section class="section tint" id="projects" aria-labelledby="projects-title">
       <div class="wrap section-grid">
         <div class="section-head">
           <h2 id="projects-title">Power BI projects</h2>
@@ -249,80 +251,90 @@
 
           <ul class="project-list">
             <li class="project" data-category="financial-reporting">
-              <div class="shot shot-empty" role="img" aria-label="Dashboard preview, screenshot not yet added"><span>Dashboard preview</span></div>
-              <div>
-                <h3><a href="projects/income-statement-report.html">Income Statement Report</a></h3>
-                <p class="category">Financial reporting</p>
-              </div>
-              <div class="project-text">
-                <p>Interactive P&amp;L with revenue breakdown, gross margin analysis, and period-over-period comparisons using time intelligence.</p>
-                <p class="tools">Power BI, DAX, Finance</p>
-              </div>
-              <div class="project-links">
-                <a href="projects/income-statement-report.html">Case study<span class="sr-only"> for the Income Statement Report</span></a>
-                <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Income%20Statement%20Report.pbix" download>Download .pbix</a>
-              </div>
-            </li>
-
-            <li class="project" data-category="sales-analysis">
-              <div class="shot shot-empty" role="img" aria-label="Dashboard preview, screenshot not yet added"><span>Dashboard preview</span></div>
-              <div>
-                <h3><a href="projects/sales-profit-dashboard.html">Sales &amp; Profit Dashboard</a></h3>
-                <p class="category">Sales analysis</p>
-              </div>
-              <div class="project-text">
-                <p>Interactive filtering, profit margins by product category, business health KPIs, and drill-through by period and segment.</p>
-                <p class="tools">Power BI, DAX, Profitability</p>
-              </div>
-              <div class="project-links">
-                <a href="projects/sales-profit-dashboard.html">Case study<span class="sr-only"> for the Sales and Profit Dashboard</span></a>
-                <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Sales%20%26%20Profit%20Dashboard.pbix" download>Download .pbix</a>
+              <img class="shot" src="assets/images/projects/income-statement-report.jpg" width="1800" height="1041" loading="lazy" alt="Income Statement Report: current and previous period table with % change, and KPI cards for revenue, cost of goods sold, gross profit and net income.">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3><a href="projects/income-statement-report.html">Income Statement Report</a></h3>
+                  <p class="category">Financial reporting</p>
+                </div>
+                <div class="project-text">
+                  <p>Interactive P&amp;L with revenue breakdown, gross margin analysis, and period-over-period comparisons using time intelligence.</p>
+                  <p class="tools">Power BI, DAX, Finance</p>
+                </div>
+                <div class="project-links">
+                  <a href="projects/income-statement-report.html">Case study<span class="sr-only"> for the Income Statement Report</span></a>
+                  <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Income%20Statement%20Report.pbix" download>Download .pbix</a>
+                </div>
               </div>
             </li>
 
             <li class="project" data-category="sales-analysis">
-              <div class="shot shot-empty" role="img" aria-label="Dashboard preview, screenshot not yet added"><span>Dashboard preview</span></div>
-              <div>
-                <h3><a href="projects/sales-performance-dashboard.html">Sales Performance Dashboard</a></h3>
-                <p class="category">Sales analysis</p>
-              </div>
-              <div class="project-text">
-                <p>Regional team productivity analysis with drill-down capabilities, ranking visuals, and year-over-year performance indicators.</p>
-                <p class="tools">Power BI, DAX, Drill-through</p>
-              </div>
-              <div class="project-links">
-                <a href="projects/sales-performance-dashboard.html">Case study<span class="sr-only"> for the Sales Performance Dashboard</span></a>
-                <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Sales%20Performance%20Dashboard.pbix" download>Download .pbix</a>
+              <img class="shot" src="assets/images/projects/sales-profit-dashboard.jpg" width="1800" height="1041" loading="lazy" alt="Sales and Profit Dashboard, sales page: total revenue, a target gauge, revenue by channel, revenue by continent and item category growth, with a map.">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3><a href="projects/sales-profit-dashboard.html">Sales &amp; Profit Dashboard</a></h3>
+                  <p class="category">Sales analysis</p>
+                </div>
+                <div class="project-text">
+                  <p>Interactive filtering, profit margins by product category, business health KPIs, and drill-through by period and segment.</p>
+                  <p class="tools">Power BI, DAX, Profitability</p>
+                </div>
+                <div class="project-links">
+                  <a href="projects/sales-profit-dashboard.html">Case study<span class="sr-only"> for the Sales and Profit Dashboard</span></a>
+                  <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Sales%20%26%20Profit%20Dashboard.pbix" download>Download .pbix</a>
+                </div>
               </div>
             </li>
 
             <li class="project" data-category="sales-analysis">
-              <div class="shot shot-empty" role="img" aria-label="Dashboard preview, screenshot not yet added"><span>Dashboard preview</span></div>
-              <div>
-                <h3><a href="projects/car-sales-dashboard.html">Car Sales Dashboard</a></h3>
-                <p class="category">Sales analysis</p>
-              </div>
-              <div class="project-text">
-                <p>KPIs covering total units sold, average price, year-over-year trends, and time intelligence metrics across sales channels.</p>
-                <p class="tools">Power BI, DAX, Time intelligence</p>
-              </div>
-              <div class="project-links">
-                <a href="projects/car-sales-dashboard.html">Case study<span class="sr-only"> for the Car Sales Dashboard</span></a>
-                <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Car%20Sales%20Dashboard.pbix" download>Download .pbix</a>
+              <img class="shot" src="assets/images/projects/sales-performance-dashboard.jpg" width="1800" height="1041" loading="lazy" alt="Sales Performance Dashboard: total revenue, revenue last year, monthly revenue chart and revenue by channel.">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3><a href="projects/sales-performance-dashboard.html">Sales Performance Dashboard</a></h3>
+                  <p class="category">Sales analysis</p>
+                </div>
+                <div class="project-text">
+                  <p>Regional team productivity analysis with drill-down capabilities, ranking visuals, and year-over-year performance indicators.</p>
+                  <p class="tools">Power BI, DAX, Drill-through</p>
+                </div>
+                <div class="project-links">
+                  <a href="projects/sales-performance-dashboard.html">Case study<span class="sr-only"> for the Sales Performance Dashboard</span></a>
+                  <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Sales%20Performance%20Dashboard.pbix" download>Download .pbix</a>
+                </div>
               </div>
             </li>
 
-            <li class="project" data-category="confidential">
-              <div>
-                <h3>Shortage and Surplus Dashboard</h3>
-                <p class="category">Work project, confidential</p>
+            <li class="project" data-category="sales-analysis">
+              <img class="shot" src="assets/images/projects/car-sales-dashboard.jpg" width="1800" height="1041" loading="lazy" alt="Car Sales Dashboard, main page: year-to-date total sales, average price and cars sold, a weekly sales trend, sales by body style and colour, a map by dealer region and a company table.">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3><a href="projects/car-sales-dashboard.html">Car Sales Dashboard</a></h3>
+                  <p class="category">Sales analysis</p>
+                </div>
+                <div class="project-text">
+                  <p>KPIs covering total units sold, average price, year-over-year trends, and time intelligence metrics across sales channels.</p>
+                  <p class="tools">Power BI, DAX, Time intelligence</p>
+                </div>
+                <div class="project-links">
+                  <a href="projects/car-sales-dashboard.html">Case study<span class="sr-only"> for the Car Sales Dashboard</span></a>
+                  <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Car%20Sales%20Dashboard.pbix" download>Download .pbix</a>
+                </div>
               </div>
-              <div class="project-text">
-                <p>Power BI analysis of cash shortages and surpluses across a multi-branch retail network. It cut reporting time and manual effort by 40%.</p>
-                <p class="tools">Power BI, DAX</p>
-              </div>
-              <div class="project-links">
-                <p class="note">Internal report. Details are available on request.</p>
+            </li>
+
+            <li class="project wide" data-category="confidential">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3>Shortage and Surplus Dashboard</h3>
+                  <p class="category">Work project, confidential</p>
+                </div>
+                <div class="project-text">
+                  <p>Power BI analysis of cash shortages and surpluses across a multi-branch retail network. It cut reporting time and manual effort by 40%.</p>
+                  <p class="tools">Power BI, DAX</p>
+                </div>
+                <div class="project-links">
+                  <p class="note">Internal report. Details are available on request.</p>
+                </div>
               </div>
             </li>
           </ul>
@@ -378,7 +390,7 @@
     </section>
 
     <!-- Certifications and education -->
-    <section class="section" id="certifications" aria-labelledby="certifications-title">
+    <section class="section tint" id="certifications" aria-labelledby="certifications-title">
       <div class="wrap section-grid">
         <div class="section-head">
           <h2 id="certifications-title">Certifications</h2>
@@ -469,7 +481,7 @@
     </section>
 
     <!-- Contact -->
-    <section class="section" id="contact" aria-labelledby="contact-title">
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-grid">
         <div>
           <h2 id="contact-title">Let's turn financial data into better business decisions.</h2>
@@ -507,13 +519,13 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="wrap footer-inner">
       <p>© <span id="year">2026</span> Ahmed Mahmoud Awaad, DipIFR. Senior Accountant in Riyadh, Saudi Arabia.</p>
       <p><a href="https://github.com/AhmedAwaad97/ahmed-awaad2-portfolio" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
     </div>
   </footer>
 
-  <!-- Certificate viewer. Falls back to opening the PDF in a new tab when <dialog> is unsupported. -->
+  <!-- Certificate viewer. Falls back to opening the file in a new tab when <dialog> is unsupported. -->
   <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
     <div class="viewer-head">
       <h2 id="viewer-title">Certificate</h2>

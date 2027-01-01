@@ -11,7 +11,7 @@ js/site.js                    Menu, counters, project filter, certificate viewer
 projects/                     One case-study page per public Power BI file
 data/videos.json              Video list. Empty for now, so the Videos section stays hidden
 assets/files/                 CV (latest), DipIFR and Efham certificates, Pioneers Hub diploma, SDAIA and Iyak certificate images
-assets/images/                Profile photo (ahmed-awaad-portrait.jpg) and social preview image (og-card.png)
+assets/images/                Profile photo (ahmed-awaad-portrait.jpg), social preview image (og-card.png), and Power BI screenshots in projects/
 *.pbix                        The four public Power BI files, at the root with the same names as in the repository
 favicon.svg, robots.txt, sitemap.xml
 README.md                     Public GitHub README, updated to match the site
@@ -31,7 +31,7 @@ Then open http://localhost:8000. Use a local server rather than double-clicking 
 
 Check these before you publish:
 
-1. The hero, About and Experience read correctly in English, "7+ years" appears where intended, and the portrait shows beside the About heading.
+1. The hero, About and Experience read correctly in English, "7+ years" appears where intended, and the portrait shows at the top of the home page, beside the introduction.
 2. Each certificate link opens in the viewer. Press Escape to close it.
 3. Resize the window to about 390 px wide. The menu should open and close, and every section should stack in one column.
 4. Keyboard only: Tab through the page. Every control should show a focus ring.
@@ -94,21 +94,20 @@ Only add videos you have published. The section stays hidden while the list is e
 
 ## Replacing the profile photo
 
-The photo is `assets/images/ahmed-awaad-portrait.jpg`, cropped to 4:5 and shown beside the About heading in `index.html`. To replace it, save the new photo with the same file name at the same 4:5 proportions, and keep the alt text in `index.html` accurate.
+The photo is `assets/images/ahmed-awaad-portrait.jpg`, cropped to 4:5 and shown at the top of the home page, beside the introduction. To replace it, save the new photo with the same file name at the same 4:5 proportions, and keep the alt text in `index.html` accurate.
 
+## Replacing a Power BI screenshot
 
-## Adding Power BI screenshots later
+The screenshots are in `assets/images/projects/`, one JPG per page shown. Each file is 1800 px wide and came from a PDF export of the report in Power BI Desktop:
 
-Each project has an empty placeholder labelled "Dashboard preview". It appears in two places: the project row in `index.html`, and above the facts table on each case-study page. The Shortage and Surplus row has no placeholder, because it is confidential.
+- `car-sales-dashboard.jpg`: Car Sales, main page
+- `sales-performance-dashboard.jpg`: Sales Performance, the only page
+- `income-statement-report.jpg`: Income Statement, the only page
+- `sales-profit-dashboard.jpg`: Sales & Profit, sales page
+- `sales-profit-profit-page.jpg`: Sales & Profit, profit page (shown on its case study only)
 
-1. Export each report from Power BI Desktop with File > Export > Export to PDF, or capture each page at 1600 px wide or more. Use only the pages you want to show.
-2. Create the folder `assets/images/projects/` and save each image there, for example `income-statement-1.png`. Keep the files under about 400 KB each, as PNG or JPG.
-3. In `index.html`, replace the placeholder in the project row with one image:
+The Shortage and Surplus row has no screenshot, because it is confidential.
 
-```html
-<img class="shot" src="assets/images/projects/income-statement-1.png" width="1600" height="1000" loading="lazy" alt="Income Statement Report, main page">
-```
+To replace a screenshot, save the new image with the same file name in the same folder. The home page and the case-study page both use that file, so one replacement updates both. Keep the files under about 400 KB each.
 
-4. On each case-study page, use the same element with the path `../assets/images/projects/...`, placed where the placeholder was.
-5. Write alt text that describes what the image shows, and use only figures that are visible in it.
-6. Check the result at 1440 px and 390 px.
+To add a page, copy one `<img class="shot" ...>` element from a case-study page, change the path to the new file, and write alt text that describes what the image shows. Use only figures that are visible in it. Check the result at 1440 px and 390 px.
